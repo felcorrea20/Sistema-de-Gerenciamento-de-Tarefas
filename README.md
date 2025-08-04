@@ -4,4 +4,4 @@ Sistema simples que gerencia tarefas, com opções de:
  - Marcar tarefas como concluídas;
  - Exibir todas as tarefas pendentes.
 
-O propósito do projeto foi de praticar conceitos.
+O propósito do projeto foi de por em prática alguns conceitos.
